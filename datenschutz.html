@@ -95,7 +95,7 @@
         <a href="/" class="back-link">← Zurück zur Startseite</a>
 
         <h1>Datenschutzerklärung</h1>
-        <p class="last-updated">Stand: Dezember 2026</p>
+        <p class="last-updated">Stand: Januar 2027</p>
 
         <h2>1. Verantwortlicher</h2>
         <p>
@@ -179,12 +179,12 @@
         <h3>
             An unseren Server übermittelt und dort gespeichert:</h3>
         <ul>
-          <li>Je Suche: Suchbegriff, Start und Ziel so, wie sie im Suchfeld stehen (nach „Mein Standort“ oder einer ausgewählten Adresse also mit Straße und Hausnummer; gespeichert wird davon nur der Ort, soweit unser Server ihn erkennt), Umkreis, Routenlänge, Zahl der Treffer, Dauer und gewählter Tarif. Ab App 2.0 außerdem: App-Version und iOS-Version, wie viele Kilometer die Suche verbraucht hat und woraus (Kilometer des Monats, gekaufte Extra-Kilometer, Kulanz und was wir übernehmen), ob Ihr Abo aus der Zeit vor 2.0 ohne Grenze gilt, und wie viele Treffer im durchsuchten Bereich lagen.</li>
-          <li>Die Koordinaten der Suchpunkte entlang Ihrer Route</li>
-          <li>Ereignisse in der App, z.&nbsp;B. Kaufseite angezeigt oder geschlossen, Kauf angetippt, Inserat geöffnet, „Kilometer reichen nicht“</li>
+          <li>Bis App 1.2.1, je Suche: Suchbegriff, Start und Ziel so, wie sie im Suchfeld stehen (nach „Mein Standort“ oder einer ausgewählten Adresse also mit Straße und Hausnummer; gespeichert wird davon nur der Ort, soweit unser Server ihn erkennt), Umkreis, Routenlänge, Zahl der Treffer, Dauer und gewählter Tarif. Ab App 1.2.2 meldet die App das nicht mehr.</li>
+          <li>Bei jeder Suche der Suchbegriff, die Koordinaten von Punkten entlang Ihrer Route und ein fester Umkreis von 25&nbsp;km um jeden Punkt, ohne Geräte-ID. Der erste Punkt ist Ihr Start, der letzte Ihr Ziel, beide nicht gerundet. Übernehmen Sie Ihren Standort als Start oder Ziel, gehört er dazu.</li>
+          <li>Bis App 1.2.1: Ereignisse in der App, z.&nbsp;B. Kaufseite angezeigt oder geschlossen, Kauf angetippt, Inserat geöffnet</li>
           <li>Zu jeder Suche, jedem Ereignis und jeder Buchung: wann genau sie bei uns ankam</li>
-          <li>Bei jedem Start der App: welche App-Version und welche iOS-Systemversion anfragt. Das steht in einer kurzen Zeile, die iOS jeder Anfrage mitgibt, etwa „anzeigen2go/13 CFNetwork/3860.600.12 Darwin/27.0.0“. Wir speichern je Tag nur, wie oft jede solche Zeile vorkam, ohne Geräte-ID und ohne IP-Adresse. Wer welche Version nutzt, lässt sich daraus nicht ablesen.</li>
-          <li>Eine Geräte-ID: die Kennung, die iOS unserer App für Ihr Gerät zuteilt. Sie enthält weder Ihren Namen noch Ihre Apple-ID. Sie steht bei jeder Suche und jedem Ereignis, die Ihre App meldet. So zählen wir die Nutzung je Gerät. Mit Ihrem Namen, Ihrer Apple-ID oder Daten anderer Anbieter verbinden wir sie nicht, und für Werbung nutzen wir sie nicht.</li>
+          <li>Bei jedem Start der App: welche App-Version und welche iOS-Systemversion anfragt. Das steht in einer kurzen Zeile, die iOS jeder Anfrage mitgibt, etwa „anzeigen2go/13 CFNetwork/3860.600.12 Darwin/27.0.0“. Wir speichern je Tag nur, wie oft jede solche Zeile vorkam, ohne Geräte-ID und ohne IP-Adresse. Wer welche Version nutzt, lässt sich daraus nicht ablesen. Die App fragt dabei, ob ihre Version noch unterstützt wird, ab App 1.2.2 auch, ob es eine neue gibt. Der Inhalt eines solchen Hinweises kommt von unserem Server.</li>
+          <li>Eine Geräte-ID: die Kennung, die iOS unserer App für Ihr Gerät zuteilt. Sie enthält weder Ihren Namen noch Ihre Apple-ID. Bis App 1.2.1 steht sie bei jeder Suche und jedem Ereignis, die Ihre App meldet. So zählen wir die Nutzung je Gerät. Ab App 1.2.2 schickt die App sie nur noch für Ihr Guthaben an Extra-Suchen: beim Start und wenn Sie zur App zurückkehren, auch wenn Sie nie Extra-Suchen gekauft haben, und bei jeder Buchung. Daraus sehen wir auch, auf wie vielen Geräten Extra-Suchen offen sind und wie lange schon. Mit Ihrem Namen, Ihrer Apple-ID oder Daten anderer Anbieter verbinden wir sie nicht, und für Werbung nutzen wir sie nicht.</li>
           <li>Ihr Guthaben an Extra-Suchen zusammen mit der Geräte-ID, die einzelnen Buchungen darauf und Buchungen, die unser Server abgewiesen hat</li>
           <li>Ab App 2.0: Ihr Konto für Extra-Kilometer. Es hat eine zufällige Kontonummer. Die App legt sie in Ihrer iCloud und auf Ihrem Gerät ab, damit Ihre Extra-Kilometer auf allen Ihren Geräten gleich sind. Bei uns steht die Kontonummer mit Ihrem Stand an Extra-Kilometern und den einzelnen Buchungen darauf. Hatten Ihre Geräte verschiedene Kontonummern, führen wir sie zu einer zusammen und merken uns, welche zu welcher gehört. Die Kontonummer enthält weder Ihren Namen noch Ihre Apple-ID.</li>
           <li>Ab App 2.0, bei jedem Kauf und jeder Erstattung von Extra-Kilometern: die Nummer, die Apple dem Kauf gibt, und ob er aus Apples Testumgebung kam. So bringt ein Kauf nie zweimal Kilometer.</li>
@@ -192,7 +192,7 @@
         </ul>
         <p>Ihre IP-Adresse nutzen wir nur im Arbeitsspeicher und nur für den laufenden Tag. Damit begrenzen wir zu viele Anfragen von einem Anschluss und zählen seine Starts nur bis zu einer Höchstzahl. Wir selbst speichern sie nicht. Railway, bei dem unser Server läuft, protokolliert jeden Zugriff mit IP-Adresse, Zeitpunkt, angefragter Server-Funktion, Ergebnis (Statuscode), Dauer und Datenmenge sowie App- und iOS-Version. Bei Buchungen von Extra-Suchen stehen dort auch die ersten acht Zeichen Ihrer Geräte-ID. Nach Angaben von Railway werden diese Protokolle nach spätestens 90 Tagen gelöscht. Mehr dazu in der <a href="https://railway.com/legal/privacy" target="_blank" rel="noopener">Datenschutzerklärung von Railway</a>.</p>
 
-        <p><strong>Zweck:</strong> Bereitstellung der Suchfunktion, der gekauften Extra-Suchen und der Extra-Kilometer und ihre Sicherung gegen Verlust, Verbesserung des Dienstes, Missbrauchsschutz und die Entscheidung, wann ältere App-Versionen nicht mehr unterstützt werden.</p>
+        <p><strong>Zweck:</strong> Bereitstellung der Suchfunktion, der gekauften Extra-Suchen und der Extra-Kilometer und ihre Sicherung gegen Verlust, Betrieb und Fehlersuche, Verbesserung des Dienstes, Missbrauchsschutz und die Entscheidung, wann ältere App-Versionen nicht mehr unterstützt werden.</p>
         <p><strong>Rechtsgrundlage:</strong> Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO) bzw. berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO).</p>
         <p><strong>Server-Standort:</strong> Unser Backend wird bei Railway (Railway Corp., USA, EU-US Data Privacy Framework zertifiziert) betrieben.</p>
         <p><strong>Speicherdauer:</strong></p>
